@@ -2,7 +2,7 @@
 
 ![kosa8](plugins/kosa8/assets/logo.png)
 
-**[kosa8](https://kosa8.com): Secure infrastructure for AI agents.**
+**[kosa8](https://kosa8.com): Zero Trust cybersecurity infrastructure for AI agents.**
 
 This plugin gives Cursor's agent a sealed Linux machine to work in. It connects
 Cursor to the kosa8 Cloud MCP server, where every sandbox is a microVM with its
@@ -31,8 +31,8 @@ its tests there."
 
 ## Pricing
 
-kosa8 is commercial software with no free tier: you need a kosa8 account on a
-plan, from $29 a month. See https://kosa8.com/pricing/. The plugin files are
+New kosa8 accounts start on Starter: free, no card, with $10 of one-time kosa8
+Cloud usage; paid plans start at $29 a month. See https://kosa8.com/pricing/. The plugin files are
 MIT licensed.
 
 ## Support
