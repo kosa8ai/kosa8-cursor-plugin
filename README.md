@@ -31,7 +31,7 @@ its tests there."
 
 ## Pricing
 
-New kosa8 accounts start on Starter: free, no card; paid plans start at $29 a month. See https://kosa8.com/pricing/. The plugin files are
+kosa8 Cloud needs a paid plan: pick one at https://kosa8.com/pricing/. The plugin files are
 MIT licensed.
 
 ## Support
